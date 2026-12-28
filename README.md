@@ -1,9 +1,9 @@
 # F06 Mathematical Preprints
 
-**26 papers · 18 in English · 8 in Chinese**<br>
+**39 papers · 31 in English · 8 in Chinese**<br>
 Select either title to open the PDF in its original language. Each entry points to the relevant theorem or section.
 
-**数学预印本目录 · 英文 18 篇，中文 8 篇**<br>
+**数学预印本目录 · 英文 31 篇，中文 8 篇**<br>
 点击任一语种的题名即可打开同一篇原文。每篇附主要结论和定理或章节位置。
 
 | Papers · 编号 | Research area · 方向 | Selected topics · 主题 |
@@ -13,6 +13,13 @@ Select either title to open the PDF in its original language. Each entry points 
 | 15–21 | [Topology and group theory · 拓扑与群论](#topology-and-group-theory) | Algebraic shifting, action dimension, RAAGs, torsion |
 | 22–24 | [Quantization and periodic interactions · 最优量化与周期相互作用](#quantization-and-periodic-interactions) | Voronoi defects, periodic Volterra kernels, defect nucleation |
 | 25–26 | [Dislocation walls · 位错墙](#dislocation-walls) | Hermite zeros, conditional entropy, splitting thresholds |
+| 26S–32 | [Variational analysis and quantization · 变分分析与量化](#variational-analysis-and-quantization) | Symmetry breaking, Fourier energy, Voronoi tessellations, grain boundaries |
+| 35–40 | [Transfers and residual towers · 同调转移与剩余塔](#transfers-and-residual-towers) | Local systems, free groups, homology gradients |
+| 43–44 | [Optimal transport · 最优输运](#optimal-transport) | Flat tori, winding radius, crystalline norms |
+| 45–50 | [Graphs and codes · 图论与编码](#graphs-and-codes) | Cubic expanders, Ramanujan graphs, query complexity, Tanner codes, Smith normal form |
+
+Numbers refer to the original manuscripts. A range denotes one paper with several parts. The supplement to 26 is labelled 26S.<br>
+沿用原稿编号，范围号表示一篇分部合稿。26S 是第 26 篇的独立补篇。
 
 > These preprints have not been peer reviewed. Generative AI contributed substantially to the mathematics and writing. The entries summarize the claims in the manuscripts under their stated assumptions.<br>
 > 各篇均为未经同行评议的预印本。生成式 AI 实质参与了数学研究与写作。目录概述各文在所列假设下提出的结论。
@@ -225,6 +232,9 @@ English PDF · 17 pp. · Theorems 1–2
 On a flat two-torus with weakly varying demand, the onset depends on a critical amplitude. A single Fourier mode gives an explicit threshold. The below-threshold absence result requires compatible site counts.<br>
 平坦二维环面上，弱密度扰动的临界幅度决定缺陷何时出现。单个 Fourier 模式有显式阈值。低于阈值的无缺陷结论要求点数与三角格相容。
 
+**Revision of 27 December 2026.** The local Taylor estimate after (10) includes the second spatial derivatives of the density. The resulting additional global error is of order |θ| and tends to zero in the stated regime. Equations (10) and (30) are unchanged.<br>
+**2026 年 12 月 27 日订正**　式（10）后的逐胞 Taylor 估计补入密度的空间二阶项。求和后新增的误差为 O(|θ|)，在文中尺度下趋零。式（10）与式（30）不变。
+
 ## Dislocation walls
 
 *Anisotropic logarithmic energy · Quadratic confinement · Γ-convergence · Phase transitions*
@@ -244,5 +254,125 @@ English PDF · 22 pp. · Theorem 1 · §9.4
 
 A variational limit with conditional Shannon entropy and a separate estimate excluding sparse competitors identify the scaled threshold. A two-branch trial gives the upper bound β<sub>∗</sub> < 1.5180282547.<br>
 含条件 Shannon 熵的变分极限结合排除稀疏竞争者的估计，给出缩放阈值的变分刻画。双分支试探构型给出上界 β<sub>∗</sub> < 1.5180282547。
+
+## Variational analysis and quantization
+
+*Dislocation walls · Fourier inequalities · Differential entropy · Optimal quantizers · Lattice defects*
+
+### 26S · [Symmetry breaking in two-branch dislocation walls](./26S-Symmetry-Breaking-in-Two-Branch-Dislocation-Walls.pdf)
+
+**[双分支位错墙的对称性破缺](./26S-Symmetry-Breaking-in-Two-Branch-Dislocation-Walls.pdf)**<br>
+English PDF · 5 pp. · §§1, 4–5
+
+An asymmetric two-branch trial improves the bound in paper 26 to β<sub>∗</sub> < 1.5174. Reflection-symmetric conditional laws with at most two atoms have infimum at least 1.518. The comparison leaves open symmetric laws with more atoms.<br>
+非对称双分支试探把第 26 篇的上界改进到 β<sub>∗</sub> < 1.5174。每层至多两点且反射对称时，下确界至少为 1.518。更多支点的对称情形仍未排除。
+
+### 27 · [Unique profiles for a Fourier energy with entropy and a moment](./27-Unique-Profiles-for-a-Fourier-Energy.pdf)
+
+**[含熵与矩约束的 Fourier 能量极小轮廓的唯一性](./27-Unique-Profiles-for-a-Fourier-Energy.pdf)**<br>
+English PDF · 15 pp. · Theorems 1, 2, 5
+
+For every positive moment order, the optimizer is unique up to translation and dilation for 0 < s ≤ 1 in every dimension and for 1 < s ≤ 2 on the line. The latter range admits a stability estimate.<br>
+任意正矩阶下，当任意维中 0 < s ≤ 1，或一维中 1 < s ≤ 2 时，最优轮廓在平移和伸缩意义下唯一。一维高阶情形另有稳定性估计。
+
+### 28 · [Arithmetic competition before Voronoi defects proliferate](./28-Arithmetic-Competition-before-Voronoi-Defects-Proliferate.pdf)
+
+**[Voronoi 缺陷增殖前的算术竞争](./28-Arithmetic-Competition-before-Voronoi-Defects-Proliferate.pdf)**<br>
+English PDF · 8 pp. · Theorem 1 · Inputs and boundaries
+
+Assuming the cited flat-torus and onset estimates, the minimum up to bounded error compares the flat configuration with two or three lattice translations. On the hexagonal torus the arithmetic gap shifts the crossover.<br>
+以文末列出的平坦环面和临界窗口估计为前提，极小值在有界误差内由平坦构型与两条或三条格平移的代价比较决定。六角环面的算术间隙会移动交叉点。
+
+### 29–32 · [Stripe energies and Voronoi quantization on flat tori](./29-32-Stripe-Energies-and-Voronoi-Quantization.pdf)
+
+**[平坦环面上的条纹能量与 Voronoi 量化](./29-32-Stripe-Energies-and-Voronoi-Quantization.pdf)**<br>
+English PDF · 32 pp. · Parts I–IV
+
+The grain-boundary model gives a second logarithm through the distribution of jump sizes. The conclusions for actual point sets and the one-dimensional reduction rely on the microscopic estimates listed in each part.<br>
+晶界模型中，跳跃大小的分布产生第二个对数项。实际点集的估计及一维约化依赖各部分列出的微观估计，须区分先后取极限和同时取极限。
+
+## Transfers and residual towers
+
+*Local coefficients · Homological domination · Normal residual p-chains · Finite quotients · Cubical manifolds*
+
+### 35–36 · [Homological transfer and domination with local coefficients](./35-36-Homological-Transfer-and-Domination-with-Local-Coefficients.pdf)
+
+**[局部系数同调的转移与支配](./35-36-Homological-Transfer-and-Domination-with-Local-Coefficients.pdf)**<br>
+English PDF · 21 pp. · Part I, Theorem 1 · Part II, Theorem A
+
+Integral transfers to finite complexes of dimensions two and three have multipliers 2 and 12 in the constructions. For domination with all local systems over the prime field, the sharp universal source dimension is d + ⌈d/(p−1)⌉.<br>
+对二、三维有限复形，整系数构造的转移乘数分别为 2 和 12。对素域上全部局部系数系统要求同调满射时，文中给出的最优通用源维数为 d + ⌈d/(p−1)⌉。
+
+### 37–40 · [Residual towers of free groups and normal homology gradients](./37-40-Residual-Towers-of-Free-Groups-and-Normal-Homology-Gradients.pdf)
+
+**[自由群剩余塔与正规覆盖的同调梯度](./37-40-Residual-Towers-of-Free-Groups-and-Normal-Homology-Gradients.pdf)**<br>
+English PDF · 27 pp. · Part I, Corollary 3 · Parts II–IV
+
+One free-group matrix has normalized nullity limits covering [0,1] as the residual normal p-chain varies. Separate constructions preserve chains in rank two and realize scaled limits in degree six on a closed cubical ten-manifold for odd p.<br>
+固定一个自由群矩阵，改变正规剩余 p 链，归一化零度的极限可覆盖 [0,1]。另给出保留原链的二生成元嵌入，并在奇素数条件下把缩放后的极限实现在十维闭立方流形的六阶同调中。
+
+## Optimal transport
+
+*Zero mean flux · Beckmann problem · Periodic transport · Winding numbers · Free orientation*
+
+### 43–44 · [Optimal transport with zero mean flux on flat tori](./43-44-Zero-Mean-Transport-on-Flat-Tori.pdf)
+
+**[平坦环面上零均值通量的最优输运](./43-44-Zero-Mean-Transport-on-Flat-Tori.pdf)**<br>
+English PDF · 24 pp. · Part I, Theorems A–C · Part II, §§1–7
+
+For Euclidean cost the worst-case cutoff exponent in inverse separation is 1 − 2<sup>1−n</sup>. For polyhedral costs a finite plan always suffices in dimension three, while some instances in dimension four admit none. Part II treats rotating crystalline norms.<br>
+欧氏代价下，以最小间距的倒数计，最坏截断半径的指数为 1 − 2<sup>1−n</sup>。对多面体范数，三维总有有限最优方案，四维已有反例。第二部研究可旋转的晶体范数。
+
+## Graphs and codes
+
+*Benjamini–Schramm convergence · Finite-field rank · Ramanujan towers · Quantum queries · MDS codes · Smith factors*
+
+### 45 · [Local convergence and finite-field rank on connected cubic covers](./45-Local-Convergence-and-Finite-Field-Rank-on-Cubic-Covers.pdf)
+
+**[连通三正则覆盖的局部收敛与有限域秩](./45-Local-Convergence-and-Finite-Field-Rank-on-Cubic-Covers.pdf)**<br>
+English PDF · 12 pp. · Theorems 1–3 · Appendices A–C
+
+Connected cubic bipartite covers with a common local limit have a range of limiting normalized adjacency ranks in every prime characteristic. The free-group interval used in Appendix A is proved in Part I of paper 37–40.<br>
+对每个素特征，具有相同局部极限的连通三正则二分覆盖，其归一化邻接秩可有一段区间的极限。附录 A 引用的自由群区间结果见第 37–40 合稿第一部。
+
+### 46 · [A polynomial proof of a Ramanujan bound for two cyclic subgroups](./46-A-Polynomial-Proof-of-a-Ramanujan-Bound.pdf)
+
+**[两个循环子群的 Ramanujan 界的多项式证明](./46-A-Polynomial-Proof-of-a-Ramanujan-Bound.pdf)**<br>
+English PDF · 15 pp. · Theorems 1, 6, 11
+
+A polynomial argument gives the coset graph bound. For fixed q = p<sup>f</sup> and sufficiently large j, simple nonbipartite Ramanujan graphs of degree q+1 on p<sup>j</sup> vertices have cyclic p-sheeted steps, logarithmic girth and local neighbor queries.<br>
+用多项式方法建立陪集图的谱界。固定 q = p<sup>f</sup>，在充分大的 j 上构造 p<sup>j</sup> 个顶点、度数 q+1 的简单非二分 Ramanujan 图，逐层为 p 重循环覆盖，围长按对数增长，可局部查询邻点。
+
+### 47 · [Linear query lower bounds for rank on cubic expanders](./47-Linear-Query-Lower-Bounds-for-Rank-on-Cubic-Expanders.pdf)
+
+**[三正则扩张图上邻接秩的线性查询下界](./47-Linear-Query-Lower-Bounds-for-Rank-on-Cubic-Expanders.pdf)**<br>
+English PDF · 8 pp. · Theorem 1 · Corollary 3
+
+For any fixed prime and fixed girth lower bound, estimating normalized rank to a suitable constant additive error requires linearly many adjacency-list queries even for quantum algorithms.<br>
+固定素数和围长下界，在文中构造的三正则二分扩张图上，以指定常数加性误差估计归一化秩，即使量子算法也需要线性次邻接表查询。
+
+### 48 · [Tanner codes with prescribed MDS constraints](./48-Tanner-Codes-with-Prescribed-MDS-Constraints.pdf)
+
+**[采用指定 MDS 局部约束的 Tanner 码](./48-Tanner-Codes-with-Prescribed-MDS-Constraints.pdf)**<br>
+English PDF · 15 pp. · Theorems 1–3
+
+With consistent edge colors and one prescribed [d,k] MDS constraint, asymptotically good families on expanders exist precisely for 2 ≤ k ≤ d−2. The locally testable construction requires 2k < d and k ≥ 2. The Ramanujan construction is separate.<br>
+统一边着色并固定同一个 [d,k] MDS 约束时，扩张图上存在渐近好码族的条件为 2 ≤ k ≤ d−2。局部可测构造要求 2k < d 且 k ≥ 2。Ramanujan 图上的构造另行给出。
+
+### 49 · [One-star maps to adjacency kernels](./49-One-Star-Maps-to-Adjacency-Kernels.pdf)
+
+**[从单星邻域到邻接核的映射](./49-One-Star-Maps-to-Adjacency-Kernels.pdf)**<br>
+English PDF · 5 pp. · Theorems 1–2
+
+On the specified family, one-star rules cannot turn a positive-rate edge code into a positive density of independent adjacency-kernel outputs. The rank obstruction also covers linear rules with matrix weights.<br>
+在指定图族上，每个输出顶点仅读取一个星邻域的规则不能把正码率边码转化为正密度的独立邻接核输出。线性秩障碍也适用于矩阵权。
+
+### 50 · [Hidden Smith factors and determinants on cubic expanders](./50-Hidden-Smith-Factors-and-Determinants-on-Cubic-Expanders.pdf)
+
+**[三正则扩张图中隐藏的 Smith 因子与行列式](./50-Hidden-Smith-Factors-and-Determinants-on-Cubic-Expanders.pdf)**<br>
+English PDF · 10 pp. · Theorems 1–3
+
+One construction changes a Smith layer while preserving the determinant and every field rank. In another, adjacency cokernels agree modulo all integers up to an exponential threshold while the absolute determinants differ by an exponential factor.<br>
+第一种构造保持行列式及所有域上的秩，却能改变指定的 Smith 层。另一种构造在指数阈值以内的每个模数下有同构的邻接余核，行列式绝对值之比仍达指数级。
 
 [Back to the index · 返回目录](#f06-mathematical-preprints)
