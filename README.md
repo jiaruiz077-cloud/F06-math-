@@ -1,9 +1,9 @@
 # F06 Mathematical Preprints
 
-**41 papers · 33 in English · 8 in Chinese**<br>
+**49 papers · 41 in English · 8 in Chinese**<br>
 Select either title to open the PDF in its original language. Each entry points to the relevant theorem or section.
 
-**数学预印本目录 · 英文 33 篇，中文 8 篇**<br>
+**数学预印本目录 · 英文 41 篇，中文 8 篇**<br>
 点击任一语种的题名即可打开同一篇原文。每篇附主要结论和定理或章节位置。
 
 | Papers · 编号 | Research area · 方向 | Selected topics · 主题 |
@@ -17,6 +17,8 @@ Select either title to open the PDF in its original language. Each entry points 
 | 35–40 | [Transfers and residual towers · 同调转移与剩余塔](#transfers-and-residual-towers) | Local systems, free groups, homology gradients |
 | 43–44 | [Optimal transport · 最优输运](#optimal-transport) | Flat tori, winding radius, crystalline norms |
 | 45–50 | [Graphs and codes · 图论与编码](#graphs-and-codes) | Cubic expanders, Ramanujan graphs, query complexity, Tanner codes, Smith normal form |
+| 65, 73 | [Representations and Sol manifolds · 表示与 Sol 流形](#representations-and-sol-manifolds) | p-adic interpolation, profinite genus, mapping degrees |
+| 78–79, 82–83 | [Arithmetic tensor approximation · 张量算术近似](#arithmetic-tensor-approximation) | Rank constraints, simultaneous cuts, group tensors, congruent lifts, marginal costs |
 | 85–86 | [Congruence and quadratic twists · 同余与二次扭曲](#congruence-and-quadratic-twists) | Finite-order matrices, conjugacy modulo 4, abelian varieties, local fields |
 
 Numbers refer to the original manuscripts. A range denotes one paper with several parts. Letter suffixes identify supplements. Gaps in the numbering are intentional.<br>
@@ -375,6 +377,76 @@ English PDF · 10 pp. · Theorems 1–3
 
 One construction changes a Smith layer while preserving the determinant and every field rank. In another, adjacency cokernels agree modulo all integers up to an exponential threshold while the absolute determinants differ by an exponential factor.<br>
 第一种构造保持行列式及所有域上的秩，却能改变指定的 Smith 层。另一种构造在指数阈值以内的每个模数下有同构的邻接余核，行列式绝对值之比仍达指数级。
+
+## Representations and Sol manifolds
+
+### 65 · [Interpolation at a single locally algebraic type](./65-Interpolation-at-a-Single-Locally-Algebraic-Type.pdf)
+
+**[单个局部代数型的插值](./65-Interpolation-at-a-Single-Locally-Algebraic-Type.pdf)**<br>
+English PDF · 11 pp. · Theorems 1, 5
+
+For GLₙ over the integers of a p-adic field, n ≥ 2, all but finitely many locally algebraic types modulo determinant twists supply every projective residue test at a fixed congruence depth. The coefficient span is restricted to integral-valued functions before reduction.<br>
+对 p 进局部域整数环上的 GLₙ（n ≥ 2），固定同余深度，按行列式扭曲取类后，除有限多个例外，单个局部代数型就能提供该深度的全部射影剩余检验。先在矩阵系数张成的空间中取整值函数，再约化。
+
+### 73 · [Mapping degrees and common covers in one profinite genus](./73-Mapping-Degrees-and-Common-Covers-in-One-Profinite-Genus.pdf)
+
+**[具有同构概有限完备化的 Sol 流形的映射度与公共覆盖](./73-Mapping-Degrees-and-Common-Covers-in-One-Profinite-Genus.pdf)**<br>
+English PDF · 35 pp. · Theorems A–C
+
+For the constructed Sol torus bundles, a matching of finite covers over their bases preserves homology, products and transfers with finite-monodromy coefficients. The logarithm of the least nonzero absolute mapping degree gives a weighted ℓ¹ distance on the grid.<br>
+对文中构造的 Sol 环面丛，可以匹配各自底空间上的有限覆盖，保持有限单值作用系数的同调、乘积与转移。非零映射度的最小绝对值取对数后，恰为格点间的加权 ℓ¹ 距离。
+
+## Arithmetic tensor approximation
+
+*Matrix rank · Smith normal form · Tensor flattenings · Arithmetic tensor geometry · Finite precision · Rate functions*
+
+### 78 · [A uniform cutoff for a norm error and a divisible error](./78-A-Uniform-Cutoff-for-Two-Errors.pdf)
+
+**[范数误差与整除误差并存时的一致截断界](./78-A-Uniform-Cutoff-for-Two-Errors.pdf)**<br>
+English PDF · 10 pp. · Theorems A–B
+
+For the identity matrix, allow rank-constrained rational approximants with denominator a and arbitrary integer multiples of M in each entry. Over all sizes and rank budgets, the largest M permitting a strict improvement in squared Frobenius error satisfies log M∗(a) = a² log a + O(log² a).<br>
+用分母为 a 的秩受限有理矩阵近似单位矩阵，并允许各元素另加 M 的任意整数倍。遍历矩阵大小和秩预算后，可严格降低 Frobenius 平方误差的最大模数满足 log M∗(a) = a² log a + O(log² a)。
+
+### 79 · [Simultaneous cuts in arithmetic approximation of diagonal tensors](./79-Simultaneous-Cuts-in-Diagonal-Tensor-Approximation.pdf)
+
+**[对角张量的算术近似与同时切分](./79-Simultaneous-Cuts-in-Diagonal-Tensor-Approximation.pdf)**<br>
+English PDF · 16 pp. · Theorems A–B
+
+For diagonal tensors, one entrywise correction must satisfy all flattening rank constraints. With at least a² distinct cuts and denominator a, a finite linear program decides whether the modulus permits a strict improvement. The refined fixed-cut estimate uses paper 78.<br>
+对角张量的同一组逐项修正须满足所有矩阵展开的秩约束。分母为 a、不同切分数至少为 a² 时，有限线性规划可判定给定模数能否严格改进误差。固定切分数的精细估计用到第 78 篇。
+
+### 82 · [Prescribed marginal costs for finite group tensors](./82-Prescribed-Marginal-Costs-for-Group-Tensors.pdf)
+
+**[有限群张量的指定边际代价](./82-Prescribed-Marginal-Costs-for-Group-Tensors.pdf)**<br>
+English PDF · 16 pp. · Theorems A–B
+
+For elementary abelian p-groups the prescribed marginal cost of the addition tensor is a transport minimum over degree distributions. For a group of order eight, the cost can equal 1/8 even when the mean-degree lower bound vanishes. A second program treats general finite abelian p-groups.<br>
+初等阿贝尔 p 群的加法张量边际代价等于次数分布上的最优输运值。在八阶群的一个例子中，平均次数给出的下界为零，实际代价为 1/8。另一规划适用于一般有限阿贝尔 p 群。
+
+### 82A · [Fixed powers of high-conductor group tensors](./82A-Fixed-Powers-of-High-Conductor-Group-Tensors.pdf)
+
+**[高导子的有限群张量及其固定次幂](./82A-Fixed-Powers-of-High-Conductor-Group-Tensors.pdf)**<br>
+English PDF · 7 pp. · Supplement · Theorem A
+
+For finite p-groups with a large central cyclic subgroup, Theorem A compares fixed tensor powers at intermediate precision. The normalized upper support functional tends to cₖ<sup>r−1</sup> over the ground field and cₖ<sup>r</sup> over its algebraic closure, for fixed r and k ≥ 3.<br>
+对具有大中心循环子群的有限 p 群，定理 A 研究中间精度下的固定次张量幂。在定理所列增长条件下，固定复制数 r 和阶数 k ≥ 3，归一化上支撑泛函在基域上趋于 cₖ<sup>r−1</sup>，在代数闭包上趋于 cₖ<sup>r</sup>。
+
+### 82B · [Finite ring tests and defect-one programs for group tensors](./82B-Finite-Ring-Tests-and-Defect-One-Programs.pdf)
+
+**[群张量的有限环检验与群阶的 p 进赋值为一时的线性规划](./82B-Finite-Ring-Tests-and-Defect-One-Programs.pdf)**<br>
+English PDF · 10 pp. · Supplement · Theorems A–B
+
+For finite group multiplication tensors, a finite enumeration determines the supporting inequalities of the marginal cost. When the p-adic valuation of the group order is one, there is also a linear program using modular representation data.<br>
+对于有限群乘法张量，有限枚举可确定边际代价的支撑不等式。群阶的 p 进赋值为一时，还可以用模表示数据建立线性规划。
+
+### 83 · [Two exponential rates for congruent lifts of multiplication tensors](./83-Two-Exponential-Rates-for-Congruent-Lifts.pdf)
+
+**[乘法张量同余提升的两种指数速率](./83-Two-Exponential-Rates-for-Congruent-Lifts.pdf)**<br>
+English PDF · 15 pp. · Theorems A–C
+
+For multiplication tensors, the paper separates the rate per logarithmic group size from the rate per copy. Theorems B and C require the number of copies to grow. The critical window is measured on the square-root scale of the elementary abelian dimension.<br>
+对乘法张量，分别计算按群阶对数归一化的速率和每份复制的速率。定理 B、C 要求复制数趋于无穷。临界窗口的尺度为初等阿贝尔子群维数的平方根。
 
 ## Congruence and quadratic twists
 
