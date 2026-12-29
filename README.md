@@ -1,9 +1,9 @@
 # F06 Mathematical Preprints
 
-**39 papers · 31 in English · 8 in Chinese**<br>
+**41 papers · 33 in English · 8 in Chinese**<br>
 Select either title to open the PDF in its original language. Each entry points to the relevant theorem or section.
 
-**数学预印本目录 · 英文 31 篇，中文 8 篇**<br>
+**数学预印本目录 · 英文 33 篇，中文 8 篇**<br>
 点击任一语种的题名即可打开同一篇原文。每篇附主要结论和定理或章节位置。
 
 | Papers · 编号 | Research area · 方向 | Selected topics · 主题 |
@@ -17,9 +17,10 @@ Select either title to open the PDF in its original language. Each entry points 
 | 35–40 | [Transfers and residual towers · 同调转移与剩余塔](#transfers-and-residual-towers) | Local systems, free groups, homology gradients |
 | 43–44 | [Optimal transport · 最优输运](#optimal-transport) | Flat tori, winding radius, crystalline norms |
 | 45–50 | [Graphs and codes · 图论与编码](#graphs-and-codes) | Cubic expanders, Ramanujan graphs, query complexity, Tanner codes, Smith normal form |
+| 85–86 | [Congruence and quadratic twists · 同余与二次扭曲](#congruence-and-quadratic-twists) | Finite-order matrices, conjugacy modulo 4, abelian varieties, local fields |
 
-Numbers refer to the original manuscripts. A range denotes one paper with several parts. The supplement to 26 is labelled 26S.<br>
-沿用原稿编号，范围号表示一篇分部合稿。26S 是第 26 篇的独立补篇。
+Numbers refer to the original manuscripts. A range denotes one paper with several parts. Letter suffixes identify supplements. Gaps in the numbering are intentional.<br>
+沿用原稿编号，范围号表示一篇分部合稿。字母后缀表示补篇，未收录的编号保留。
 
 > These preprints have not been peer reviewed. Generative AI contributed substantially to the mathematics and writing. The entries summarize the claims in the manuscripts under their stated assumptions.<br>
 > 各篇均为未经同行评议的预印本。生成式 AI 实质参与了数学研究与写作。目录概述各文在所列假设下提出的结论。
@@ -374,5 +375,25 @@ English PDF · 10 pp. · Theorems 1–3
 
 One construction changes a Smith layer while preserving the determinant and every field rank. In another, adjacency cokernels agree modulo all integers up to an exponential threshold while the absolute determinants differ by an exponential factor.<br>
 第一种构造保持行列式及所有域上的秩，却能改变指定的 Smith 层。另一种构造在指数阈值以内的每个模数下有同构的邻接余核，行列式绝对值之比仍达指数级。
+
+## Congruence and quadratic twists
+
+*Dokchitser’s question · Integral representations · Local-global principles · CM elliptic curves · Frobenius*
+
+### 85 · [Finite-order matrices conjugate modulo four but not over the 2-adic field](./85-Finite-Order-Matrices-Conjugate-Modulo-Four.pdf)
+
+**[模四共轭但在二进有理数域上不共轭的有限阶矩阵](./85-Finite-Order-Matrices-Conjugate-Modulo-Four.pdf)**<br>
+English PDF · 1 p. · Construction and conjugacy test
+
+Two integral matrices of size eight and order eight are conjugate modulo four by a unimodular change of basis. Their traces are −2 and 2, so they are not conjugate over the 2-adic field. This addresses the supplementary question of Dokchitser at two.<br>
+给出两个八阶整数方阵，群论意义下的阶也均为八。它们经整系数幺模基变换后模四共轭，但迹分别为 −2 和 2，故在二进有理数域上不共轭。这对应 Dokchitser 在素数 2 处的附问。
+
+### 86 · [Quadratic twists of reductions and twists over completions](./86-Quadratic-Twists-of-Reductions-and-Completions.pdf)
+
+**[约化上的二次扭曲与完备化上的二次扭曲](./86-Quadratic-Twists-of-Reductions-and-Completions.pdf)**<br>
+English PDF · 2 pp. · Theorem 1 · §§2–3
+
+Over ℚ(√3, √−2), a pair of principally polarized abelian fourfolds satisfy the quadratic twist condition up to isogeny at almost all good reductions. At completions of density one half, every quadratic twist has zero Hom from the other variety. Dimension four is minimal.<br>
+在数域 ℚ(√3, √−2) 上构造两个主极化阿贝尔四维簇。在几乎所有好约化处，两者在同源意义下互为二次扭曲。在密度为一半的完备化处，无论怎样二次扭曲，两者之间都没有非零同态。四维是这种现象的最低维数。
 
 [Back to the index · 返回目录](#f06-mathematical-preprints)
