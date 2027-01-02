@@ -1,9 +1,9 @@
 # F06 Mathematical Preprints
 
-**56 papers · 48 in English · 8 in Chinese**<br>
+**75 papers · 67 in English · 8 in Chinese**<br>
 Select either title to open the PDF in its original language. Each entry points to the relevant theorem or section.
 
-**数学预印本目录 · 英文 48 篇，中文 8 篇**<br>
+**数学预印本目录 · 英文 67 篇，中文 8 篇**<br>
 点击任一语种的题名即可打开同一篇原文。每篇附主要结论和定理或章节位置。
 
 | Papers · 编号 | Research area · 方向 | Selected topics · 主题 |
@@ -22,9 +22,11 @@ Select either title to open the PDF in its original language. Each entry points 
 | 85–86 | [Congruence and quadratic twists · 同余与二次扭曲](#congruence-and-quadratic-twists) | Finite-order matrices, conjugacy modulo 4, abelian varieties, local fields |
 | X2 | [Modular Iwasawa algebras · 模 Iwasawa 代数](#modular-iwasawa-algebras) | Faithful prime ideals, central control, Frobenius powers |
 | 87–92 | [Probability, graph spectra and Lie algebras · 概率、图谱与李代数](#probability-graph-spectra-and-lie-algebras) | Johnson graphs, Meester’s conjecture, complete mixability, Lovász and Schrijver numbers, faithful representations |
+| 93–103 | [Geometry, algebra and algorithms · 几何、代数与算法](#geometry-algebra-and-algorithms) | Area-universality, split polynomial maps, algebraic independence, streaming algorithms, fractional cut covers |
+| 104–111 | [Decision theory and discrete mathematics · 决策理论与离散数学](#decision-theory-and-discrete-mathematics) | Blackwell dominance, Laurent kernels, exterior shifting, Atiyah denominators, Gaussian noise, Max-Cut |
 
-Numbers are manuscript identifiers. Entries 87–92 continue the numerical series. A range denotes one paper with several parts. Letter suffixes identify supplements. Gaps in the numbering are intentional.<br>
-保留原稿编号，87–92 接续原数字序列。范围号表示一篇分部合稿。字母后缀表示补篇，未收录的编号保留。
+Numbers are manuscript identifiers. Entries 87–111 continue the numerical series. A range denotes one paper with several parts. Letter suffixes identify supplements. Gaps in the numbering are intentional.<br>
+保留原稿编号，87–111 接续原数字序列。范围号表示一篇分部合稿。字母后缀表示补篇，未收录的编号保留。
 
 > These preprints have not been peer reviewed. Generative AI contributed substantially to the mathematics and writing. The entries summarize the claims in the manuscripts under their stated assumptions.<br>
 > 各篇均为未经同行评议的预印本。生成式 AI 实质参与了数学研究与写作。目录概述各文在所列假设下提出的结论。
@@ -550,5 +552,203 @@ For fixed nilpotency class at least three, the paper bounds the additive error i
 固定幂零阶至少为三，给出任意域上最小忠实表示维数的加性误差阶。一般端块构造要求无限域。在完美域上，用张量求值给出两个最小维数相等的充分特征门槛，仅依赖幂零阶。
 
 *Witt dimensions, faithful nilrepresentations, matrix products, positive characteristic*
+
+[Back to the index · 返回目录](#f06-mathematical-preprints)
+
+## Geometry, algebra and algorithms
+
+### 93 · [Degrees of area maps and the classification of small triangulations](./93-Area-Maps-and-Small-Triangulations.pdf)
+
+**[面积映射的度数与小型三角剖分的分类](./93-Area-Maps-and-Small-Triangulations.pdf)**<br>
+English PDF · 14 pp. · Theorems 1 and 7 · [Checks](./proofs/93-111/README.md#paper-93)
+
+A nine-vertex triangulation has two embeddings with different area-universality behavior. Degree and sector certificates give a proposed classification through ten vertices.<br>
+同一九顶点三角剖分的两个嵌入具有不同的面积普适性。利用实度数和分区证书，给出至多十个顶点的候选分类。
+
+*Area-universality, plane graphs, signed degree, Kleist*
+
+### 94 · [Generic fiber degrees of split polynomial maps](./94-Generic-Fibers-of-Split-Polynomial-Maps.pdf)
+
+**[分裂多项式映射的一般纤维次数](./94-Generic-Fibers-of-Split-Polynomial-Maps.pdf)**<br>
+English PDF · 4 pp. · Theorems 1 and 3 · [Checks](./proofs/93-111/README.md#paper-94)
+
+Under a position condition on the offsets, the generic degree equals a count of independent transversals. The resulting approximation uses existing common-base algorithms. Exact counting is already #P-hard for split quadratics.<br>
+在偏移满足位置条件时，一般纤维次数等于独立横截数。近似计算使用已有的公共基算法。精确计数在分裂二次情形已是 #P 困难的。
+
+*Matroid intersection, algebraic geometry, counting, formal branches*
+
+### 95 · [Cycle counts and Smith exponents for affine permutations](./95-Affine-Permutations-and-Smith-Exponents.pdf)
+
+**[仿射置换的循环数与 Smith 指数](./95-Affine-Permutations-and-Smith-Exponents.pdf)**<br>
+English PDF · 2 pp. · Theorem 1 and Section 3 · [Checks](./proofs/93-111/README.md#paper-95)
+
+For a fixed automorphism of a finite abelian p-group, the cycle count of an affine translate determines its cycle type. The paper relates this count to the Smith exponents for a fixed admissible scalar weight.<br>
+固定有限阿贝尔 p 群的自同构后，仿射平移所得的循环总数决定循环型。文章还给出满足指定条件的固定标量权下的 Smith 指数。
+
+*Finite abelian groups, affine dynamics, Smith normal form*
+
+### 96 · [Predicting a bit from overlapping local reports](./96-Predicting-a-Bit-from-Overlapping-Reports.pdf)
+
+**[从重叠的局部报告预测一个比特](./96-Predicting-a-Bit-from-Overlapping-Reports.pdf)**<br>
+English PDF · 8 pp. · Theorem 1 · [Checks](./proofs/93-111/README.md#paper-96)
+
+An explicit balanced Boolean function on uniform inputs resists a single batch of local reports even when their supports overlap. Two batches of parity queries compute the same function exactly in the stated regime.<br>
+构造一个显式平衡布尔函数。在均匀输入下，单批局部报告即使允许重叠也难以预测它，而在文中参数范围内两批奇偶查询可精确计算。
+
+*Composition complexity, locality, feedback, parity queries*
+
+### 97 · [Which decisions can two binary replies represent?](./97-Decisions-with-Two-Binary-Replies.pdf)
+
+**[两个二元回复能表示哪些决策？](./97-Decisions-with-Two-Binary-Replies.pdf)**<br>
+English PDF · 11 pp. · Theorems 1, 3 and 6 · [Checks](./proofs/93-111/README.md#paper-97)
+
+A finite linear program gives the least uniform error in representing a decision problem by two noncommunicating binary replies. The article also gives a separation between ordinary actions and teams with private questions.<br>
+用有限线性规划计算两名不能通信的参与者以二元回复表示决策问题的最小一致误差，并区分普通行动与分别接收问题的团队决策。
+
+*Blackwell comparison, XOR games, common information, decision theory*
+
+### 98 · [Gap hardness for fractional cut covers at every threshold](./98-Fractional-Cut-Covers-at-Every-Threshold.pdf)
+
+**[分数割覆盖在各阈值的间隙困难性](./98-Fractional-Cut-Covers-at-Every-Threshold.pdf)**<br>
+English PDF · 9 pp. · Theorem 1 and Corollary 2 · [Checks](./proofs/93-111/README.md#paper-98)
+
+The proposed constant-gap reduction covers every fixed interior real threshold for fractional r-cut covers, including on dense connected regular graphs. The NP-completeness statement requires polynomial-time comparison with rationals. The paper credits earlier rational-threshold results.<br>
+候选间隙归约覆盖分数 r 割的每个固定内部实阈值，也适用于稠密连通正则图。NP 完全性另要求能在多项式时间内与有理数比较。文中区分了已有的有理阈值结果。
+
+*Šámal conjecture, cubical coloring, NP-hardness, regular graphs*
+
+### 99 · [Explicit synthesis of sparse product laws](./99-Explicit-Synthesis-of-Sparse-Product-Laws.pdf)
+
+**[稀疏乘积律的显式合成](./99-Explicit-Synthesis-of-Sparse-Product-Laws.pdf)**<br>
+English PDF · 29 pp. · Theorems 1 and 2, Sections 6–10 · [Checks](./proofs/93-111/README.md#paper-99)
+
+The paper studies the randomness used to select sites in a product experiment. It gives a sparse sampler and a refined support-size expansion for two finite-alphabet emissions. Independent randomness at each site is accounted for separately.<br>
+研究乘积试验中选择扰动位置所需的随机性，给出稀疏抽样器及两种有限字母输出律下的支撑规模展开。各位置的独立随机性另计。
+
+*Channel resolvability, sparse simulation, total variation, pulse-position modulation*
+
+### 100 · [Uniform near-linear evaluation on the second Garcia–Stichtenoth tower](./100-Evaluation-on-the-Second-Garcia-Stichtenoth-Tower.pdf)
+
+**[第二 Garcia–Stichtenoth 塔上的统一近线性求值](./100-Evaluation-on-the-Second-Garcia-Stichtenoth-Tower.pdf)**<br>
+English PDF · 14 pp. · Theorems 1 and 2 · [Checks](./proofs/93-111/README.md#paper-100)
+
+For a fixed square field, the proposed deterministic algorithm includes preparation, evaluation, membership testing and inversion on the image for prescribed complete split fibers with Taylor multiplicities.<br>
+固定平方阶有限域，在指定的完整分裂纤维和 Taylor 重数条件下，候选确定性算法将预处理、求值、成员判定与像上求逆纳入统一的复杂度估计。
+
+*Function fields, algebraic geometry codes, Riemann–Roch spaces, fast evaluation*
+
+### 101 · [How much memory can noisy optimum predictions buy?](./101-Noisy-Optimum-Predictions-and-Streaming-Space.pdf)
+
+**[带噪最优预测能节省多少流式空间？](./101-Noisy-Optimum-Predictions-and-Streaming-Space.pdf)**<br>
+English PDF · 19 pp. · Theorems 1, 2 and 12 · [Checks](./proofs/93-111/README.md#paper-101)
+
+For persistent independent noisy predictions of an optimum assignment, the article studies the joint dependence of streaming space on accuracy and prediction bias in Boolean Max-CSPs. It distinguishes simple signed scopes, parallel edges and bounded occurrence.<br>
+研究最优赋值的独立持久噪声预测下，布尔 Max-CSP 流式空间对精度和预测偏差的联合依赖。简单带符号约束、重边和有界出现次数分别讨论。
+
+*Learning-augmented algorithms, streaming complexity, constraint satisfaction*
+
+### 102 · [Global signed-area rigidity of triangulated spheres](./102-Global-Signed-Area-Rigidity-of-Spheres.pdf)
+
+**[三角剖分球面的全局有向面积刚性](./102-Global-Signed-Area-Rigidity-of-Spheres.pdf)**<br>
+English PDF · 9 pp. · Theorems 1, 2 and 6 · [Checks](./proofs/93-111/README.md#paper-102)
+
+The proposed classification identifies stacked spheres as the degree-one cases of the normalized signed-area map. The paper distinguishes generic rigidity, uniqueness for positive assignments and area-universality.<br>
+候选分类将堆叠球面刻画为归一化有向面积映射的次数一情形。一般刚性、正面积赋值的唯一性和面积普适性分别讨论。
+
+*Triangulated spheres, vertex splitting, generic degree, global rigidity*
+
+### 103 · [Algebraic independence of split quadratics and the non-split boundary in characteristic two](./103-Algebraic-Independence-of-Split-Quadratics.pdf)
+
+**[特征二下分裂二次式的代数独立性与非分裂边界](./103-Algebraic-Independence-of-Split-Quadratics.pdf)**<br>
+English PDF · 15 pp. · Theorem 1 and Corollary 2 · [Checks](./proofs/93-111/README.md#paper-103)
+
+The article argues that a known second-order criterion is complete for products of two linear forms in characteristic two. It gives a one-sided randomized test over finite fields and illustrates the role of field extensions.<br>
+论证已有二阶判据在特征二的两个线性形式之积上完备，给出有限域上的单侧随机检验，并举例说明扩域的作用。
+
+*Algebraic independence testing, Jacobian rank, inseparability, matroid intersection*
+
+[Back to the index · 返回目录](#f06-mathematical-preprints)
+
+## Decision theory and discrete mathematics
+
+### 104 · [How many actions detect a failure of Blackwell dominance?](./104-Blackwell-Dominance-with-Eleven-Signals.pdf)
+
+**[检测 Blackwell 支配失败需要多少行动？](./104-Blackwell-Dominance-with-Eleven-Signals.pdf)**<br>
+English PDF · 7 pp. · Theorems 1 and 5 · [Checks](./proofs/93-111/README.md#paper-104) · [Certificate appendix](./proofs/93-111/104/Certificate.pdf)
+
+With four states and eleven signals on each side, exact rational examples show that ten actions need not suffice, for every prescribed hull size in the stated range. The separate unrestricted-rival bound uses the geometric results of papers 09–11.<br>
+四状态且双方各有十一信号时，对指定范围的每种后验凸包规模，有理数证书表明十个行动可能仍然不够。对手信号数不限时的上界另用第 09–11 篇的几何结果。
+
+*Blackwell order, finite experiments, posterior polytopes, decision theory*
+
+### 105 · [Integral kernel heights for Laurent matrices with a rational splitting](./105-Integral-Kernel-Heights-for-Laurent-Matrices.pdf)
+
+**[有理分裂下 Laurent 矩阵的整数核高度](./105-Integral-Kernel-Heights-for-Laurent-Matrices.pdf)**<br>
+English PDF · 4 pp. · Theorem 1 and the two-variable example · [Checks](./proofs/93-111/README.md#paper-105)
+
+A split kernel frame and a rank condition at the primes dividing its denominator give a uniform height estimate. An exact formula on two-generator quotients exhibits the effect of shear and the sharp logarithmic correction.<br>
+在核标架具有有理分裂且分母素因子满足秩条件时，给出一致高度估计。二生成商上的精确公式展示剪切参数的作用和对数修正的尖锐性。
+
+*Laurent polynomials, lattice covolume, abelian covers, Mahler measure*
+
+### 106 · [Exterior shifting of two surface triangulations in every characteristic](./106-Exterior-Shifting-of-Two-Surface-Triangulations.pdf)
+
+**[两种曲面三角剖分在任意特征下的外代数移位](./106-Exterior-Shifting-of-Two-Surface-Triangulations.pdf)**<br>
+English PDF · 4 pp. · Theorem 1 and the determinant tables · [Checks](./proofs/93-111/README.md#paper-106)
+
+Integer minors certify the homology lex-segment property for the specific torus and projective plane in Problem 6.4 of Bulavka, Nevo and Peled. The paper records a consequence for random Delaunay triangulations.<br>
+用整数子式验证 Bulavka、Nevo 与 Peled 问题 6.4 所指定的环面与实射影平面的同调字典序初段性质，并给出随机 Delaunay 三角剖分的推论。
+
+*Exterior algebraic shifting, torus, projective plane, all primes, SoCG 2026*
+
+### 107 · [Elementary divisors of complementary maps in an exterior face algebra](./107-Elementary-Divisors-in-Exterior-Face-Algebras.pdf)
+
+**[外代数面环中互补映射的初等因子](./107-Elementary-Divisors-in-Exterior-Face-Algebras.pdf)**<br>
+English PDF · 4 pp. · Theorem 1 and Section 4 · [Checks](./proofs/93-111/README.md#paper-107)
+
+A layer-by-layer bound for a complementary map over a characteristic-zero discrete valuation ring detects torsion in two homology degrees. A lens-space calculation tests the prediction at depth two.<br>
+用特征零离散赋值环上的逐层界估计互补映射的余核，检测两个同调次数的挠量，并以透镜空间检验第二层。
+
+*Exterior face algebras, Smith invariants, lens spaces, torsion*
+
+### 108 · [Character tests for center-valued Atiyah denominators in integral linear groups](./108-Center-Valued-Atiyah-Denominators.pdf)
+
+**[整数线性群中心值 Atiyah 分母的特征标检验](./108-Center-Valued-Atiyah-Denominators.pdf)**<br>
+English PDF · 6 pp. · Theorems 1 and 4 · [Checks](./proofs/93-111/README.md#paper-108)
+
+The article gives a character test for rational Iwasawa ranks and a denominator bound for full integral linear groups. In even special-linear dimension the stated inclusion is for twice the trace.<br>
+提出有理 Iwasawa 秩的特征标检验及整数线性群的分母界。在偶数维特殊线性群情形，文中的包含关系针对迹的两倍。
+
+*Center-valued trace, Atiyah conjecture, Iwasawa ranks, integral linear groups*
+
+### 109 · [Exact joint types, Gaussian noise and strict vector colorings](./109-Exact-Joint-Types-and-Gaussian-Noise.pdf)
+
+**[精确联合类型、高斯噪声与严格向量着色](./109-Exact-Joint-Types-and-Gaussian-Noise.pdf)**<br>
+English PDF · 13 pp. · Theorems 1 and 2 · [Checks](./proofs/93-111/README.md#paper-109)
+
+A finite graph model for Gaussian noise leads to a proposed sharp Max-Cut profile at a fixed strict vector chromatic budget. The paper explains the relation to the multislice estimates in paper 87 and the distinct graph ratio in paper 91.<br>
+用高斯噪声的有限图模型研究固定严格向量色数预算下的尖锐最大割界，并说明与第 87 篇多切片估计、第 91 篇图参数比值的关系。
+
+*Gaussian noise stability, strict vector coloring, Max-Cut, transitive graphs*
+
+### 110 · [Conditional generation after a permutation table is erased](./110-Conditional-Generation-after-Table-Erasure.pdf)
+
+**[置换表擦除后的条件生成](./110-Conditional-Generation-after-Table-Erasure.pdf)**<br>
+English PDF · 17 pp. · Theorem 3 and Corollary 4
+
+The proposed coding formulas describe repeated independent generations from one stored state at two storage scales. They allow unrestricted offline computation and distinguish the cost of addresses from that of latent dependence.<br>
+在两种存储尺度下，用候选编码公式刻画从同一存储状态反复独立生成的能力。允许无限制离线计算，区分地址成本与潜在依赖的成本。
+
+*Conditional sampling, random permutations, repeated calls, hypergraph Lagrangians*
+
+### 111 · [A sharp space lower bound for Max-Cut in random-order streams](./111-Max-Cut-in-Random-Order-Streams.pdf)
+
+**[随机序流中最大割的尖锐空间下界](./111-Max-Cut-in-Random-Order-Streams.pdf)**<br>
+English PDF · 12 pp. · Theorems 1 and 2
+
+The paper proposes an Ω(n log n) bit lower bound for one-pass estimation of the Max-Cut value on simple graphs in uniformly random order at any fixed advantage over one half. It distinguishes the previously known linear bit bound.<br>
+对于均匀随机顺序输入的简单图，提出单遍估计最大割值在任意固定正优势下需要 Ω(n log n) 比特的下界，并区分已知的线性比特下界。
+
+*Random-order streaming, Max-Cut, space complexity, Fourier analysis*
 
 [Back to the index · 返回目录](#f06-mathematical-preprints)
